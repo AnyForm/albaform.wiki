@@ -5,7 +5,7 @@
 ### Fixed Branch
 - `main` (default): 개발 서버를 배포하는 브랜치로, 기능 개발 및 버그 픽스가 완료된 코드가 Merge 되는 Target Branch 입니다.
 
-### Category for Temporary Branch
+### Type for Temporary Branch
 `main` 브랜치로부터 분기되어 개발이 진행되며, 완료 시 `main` 브랜치로 Merge 됩니다. Merge 후에는 해당 브랜치를 삭제합니다.
 
 - `feat/#{issue_number}`: 디자인 포함 기능 개발 브랜치, 기능 개발을 위한 브랜치
@@ -29,7 +29,7 @@
 
 Title
 ```
-[{category}/#{issue_number}] {title}
+[{type}/#{issue_number}] {title}
 ```
 
 Description
