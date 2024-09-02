@@ -18,7 +18,7 @@
 ## Commit Message Convention
 
 ```
-#{issue_number} {title}
+#{issue_number} {type}: {title}
 
 {description}
 ```
